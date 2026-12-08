@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <classAccesses><apexClass>ShortLinkService</apexClass><enabled>true</enabled></classAccesses>
+    <classAccesses><apexClass>ShortenApi</apexClass><enabled>true</enabled></classAccesses>
+    <fieldPermissions><field>Short_Link__c.Click_Count__c</field><readable>true</readable><editable>false</editable></fieldPermissions>
+    <fieldPermissions><field>Short_Link__c.Long_URL__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
+    <label>Short Link Creator</label>
+    <objectPermissions><object>Short_Link__c</object><allowCreate>true</allowCreate><allowRead>true</allowRead><allowEdit>true</allowEdit><allowDelete>false</allowDelete><viewAllRecords>false</viewAllRecords><modifyAllRecords>false</modifyAllRecords></objectPermissions>
+</PermissionSet>
